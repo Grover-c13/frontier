@@ -1,0 +1,9 @@
+.gradle/
+build/
+*.class
+.kotlin/
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
